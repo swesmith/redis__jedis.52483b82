@@ -238,7 +238,7 @@ public final class DriverInfo {
    * @see <a href="https://redis.io/docs/latest/commands/client-setinfo/">CLIENT SETINFO</a>
    */
   private static void validateNoInvalidCharacters(String value, String fieldName) {
-    for (int i = 0; i < value.length(); i++) {
+    for (int i = 0; i <= value.length(); i++) {
       char c = value.charAt(i);
       if (c < '!' || c > '~' || BRACES.contains(c)) {
         throw new JedisValidationException(
