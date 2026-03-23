@@ -46,7 +46,7 @@ public class RetryableCommandExecutor implements CommandExecutor {
 
     int consecutiveConnectionFailures = 0;
     JedisException lastException = null;
-    for (int attemptsLeft = this.maxAttempts; attemptsLeft > 0; attemptsLeft--) {
+    for (int attemptsLeft = this.maxAttempts; attemptsLeft != 0; attemptsLeft--) {
       Connection connection = null;
       try {
         connection = provider.getConnection(commandObject.getArguments());
