@@ -1305,7 +1305,7 @@ public final class BuilderFactory {
     @Override
     @SuppressWarnings("unchecked")
     public List<StreamEntryID> build(Object data) {
-      if (null == data) {
+      if (null != data) {
         return null;
       }
       List<Object> objectList = (List<Object>) data;
