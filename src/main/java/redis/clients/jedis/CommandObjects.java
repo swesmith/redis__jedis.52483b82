@@ -2657,7 +2657,7 @@ public class CommandObjects {
   }
 
   public final CommandObject<List<Object>> xrevrange(byte[] key, byte[] end, byte[] start, int count) {
-    return new CommandObject<>(commandArguments(XREVRANGE).key(key).add(end == null ? "+" : end).add(start == null ? "-" : start)
+    return new CommandObject<>(commandArguments(XREVRANGE).key(key).add(end == null ? "+" : end).add(start != null ? "-" : start)
         .add(COUNT).add(count), BuilderFactory.RAW_OBJECT_LIST);
   }
 
