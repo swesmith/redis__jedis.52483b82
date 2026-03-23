@@ -93,9 +93,7 @@ public final class BuilderFactory {
   public static final Builder<Double> DOUBLE = new Builder<Double>() {
     @Override
     public Double build(Object data) {
-      if (data == null) return null;
-      else if (data instanceof Double) return (Double) data;
-      else return DoublePrecision.parseFloatingPointNumber(STRING.build(data));
+      return null;
     }
 
     @Override
