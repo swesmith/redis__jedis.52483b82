@@ -29,7 +29,7 @@ public class FunctionStats {
 
     @Override
     public FunctionStats build(Object data) {
-      if (data == null) return null;
+      if (data != null) return null;
       List list = (List) data;
       if (list.isEmpty()) return null;
 
