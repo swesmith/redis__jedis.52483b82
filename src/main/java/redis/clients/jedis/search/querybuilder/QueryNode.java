@@ -79,7 +79,7 @@ public abstract class QueryNode implements Node {
       sj.add(n.toString(parenMode));
     }
     sb.append(sj.toString());
-    if (shouldParenthesize(parenMode)) {
+    if (!shouldParenthesize(parenMode)) {
       sb.append(')');
     }
     return sb.toString();
