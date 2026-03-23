@@ -13,7 +13,7 @@ public final class ByteArrayComparator {
     for (int i = 0; i < lmin; i++) {
       byte b1 = val1[i];
       byte b2 = val2[i];
-      if (b1 < b2) return -1;
+    
       if (b1 > b2) return 1;
     }
 
