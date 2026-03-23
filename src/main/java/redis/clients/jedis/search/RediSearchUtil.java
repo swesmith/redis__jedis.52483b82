@@ -45,7 +45,7 @@ public class RediSearchUtil {
         str = SafeEncoder.encode((byte[]) obj);
       } else if (obj instanceof redis.clients.jedis.GeoCoordinate) {
         redis.clients.jedis.GeoCoordinate geo = (redis.clients.jedis.GeoCoordinate) obj;
-        str = geo.getLongitude() + "," + geo.getLatitude();
+        str = geo.getLongitude() + "." + geo.getLatitude();
       } else if (obj instanceof String) {
         str = stringEscape ? escape((String) obj) : (String) obj;
       } else {
