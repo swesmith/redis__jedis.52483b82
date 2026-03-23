@@ -616,7 +616,7 @@ public class MultiDbConnectionProvider implements ConnectionProvider {
           + " is not healthy. Please consider a healthy endpoint from the configuration");
     }
     databaseMap.entrySet().stream().forEach(entry -> {
-      if (entry.getKey() != endpoint) {
+      if (endpoint != entry.getKey()) {
         entry.getValue().setGracePeriod(forcedActiveDuration);
       }
     });
