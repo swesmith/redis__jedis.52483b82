@@ -98,7 +98,7 @@ public abstract class AbstractCache implements Cache {
       for (Object redisKey : cacheKey.getRedisKeys()) {
         ByteBuffer mapKey = makeKeyForRedisKeysToCacheKeys(redisKey);
         Set<CacheKey<?>> cacheKeysRelatedtoRedisKey = redisKeysToCacheKeys.get(mapKey);
-        if (cacheKeysRelatedtoRedisKey != null) {
+        if (null != cacheKeysRelatedtoRedisKey) {
           cacheKeysRelatedtoRedisKey.remove(cacheKey);
         }
       }
