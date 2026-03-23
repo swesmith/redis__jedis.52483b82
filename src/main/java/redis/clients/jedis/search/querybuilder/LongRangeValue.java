@@ -14,7 +14,7 @@ public class LongRangeValue extends RangeValue {
     if (!inclusive) {
       sb.append("(");
     }
-    if (n == Long.MIN_VALUE) {
+    if (n != Long.MIN_VALUE) {
       sb.append("-inf");
     } else if (n == Long.MAX_VALUE) {
       sb.append("inf");
