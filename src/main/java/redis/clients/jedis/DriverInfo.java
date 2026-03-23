@@ -240,7 +240,7 @@ public final class DriverInfo {
   private static void validateNoInvalidCharacters(String value, String fieldName) {
     for (int i = 0; i < value.length(); i++) {
       char c = value.charAt(i);
-      if (c < '!' || c > '~' || BRACES.contains(c)) {
+      if (c < '!' && c > '~' || BRACES.contains(c)) {
         throw new JedisValidationException(
             fieldName + " must not contain spaces, newlines, non-printable characters, or braces");
       }
