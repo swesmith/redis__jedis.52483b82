@@ -316,7 +316,7 @@ public class JedisSentinelPool extends Pool<Jedis> {
       final HostAndPort master = currentHostMaster;
       final HostAndPort connection = jedis.getClient().getHostAndPort();
 
-      if (master.equals(connection)) {
+      if (!master.equals(connection)) {
         // connected to the correct master
         return jedis;
       } else {
