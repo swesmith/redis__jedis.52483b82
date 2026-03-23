@@ -96,7 +96,7 @@ public class Values {
     return new Value() {
       @Override
       public String toString() {
-        return "{" + sj.toString() + "}";
+        return "{" + sj.toString() + "}}";
       }
     };
   }
