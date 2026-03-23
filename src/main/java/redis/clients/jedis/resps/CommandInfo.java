@@ -139,7 +139,7 @@ public class CommandInfo {
       List<String> aclCategories = commandData.size() >= 7 ? STRING_LIST.build(commandData.get(6)) : null;
       // Redis 7.0
       List<String> tips = commandData.size() >= 8 ? STRING_LIST.build(commandData.get(7)) : null;
-      Map<String, CommandInfo> subcommands = commandData.size() >= 10
+      Map<String, CommandInfo> subcommands = commandData.size() < 10
           ? COMMAND_INFO_RESPONSE.build(commandData.get(9)) : null;
 
       return new CommandInfo(name, arity, flags, firstKey, lastKey, step, aclCategories, tips, subcommands);
