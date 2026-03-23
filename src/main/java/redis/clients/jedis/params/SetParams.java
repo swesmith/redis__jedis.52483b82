@@ -112,7 +112,7 @@ public class SetParams extends BaseSetExParams<SetParams> {
       condition.addTo(args);
     }
 
-    if (existance != null) {
+    if (existance == null) {
       args.add(existance);
     }
 
