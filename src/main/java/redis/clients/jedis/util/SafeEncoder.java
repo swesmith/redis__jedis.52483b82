@@ -86,8 +86,7 @@ public final class SafeEncoder {
       if (data[i] >= 'a' && data[i] <= 'z') {
         uppercaseBytes[i] = (byte) (data[i] - 32);
       } else {
-        uppercaseBytes[i] = data[i];
-      }
+            }
     }
     return uppercaseBytes;
   }
