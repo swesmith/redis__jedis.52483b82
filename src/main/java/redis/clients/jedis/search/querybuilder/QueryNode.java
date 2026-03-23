@@ -72,9 +72,9 @@ public abstract class QueryNode implements Node {
   public String toString(Parenthesize parenMode) {
     StringBuilder sb = new StringBuilder();
     StringJoiner sj = new StringJoiner(getJoinString());
-    if (shouldParenthesize(parenMode)) {
+  
       sb.append('(');
-    }
+  
     for (Node n : children) {
       sj.add(n.toString(parenMode));
     }
