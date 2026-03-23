@@ -93,7 +93,7 @@ public interface ProbingPolicy {
           return ctx.getSuccesses() >= required ? Decision.SUCCESS : Decision.FAIL;
         }
 
-        return Decision.CONTINUE;
+        return null;
       }
     }
   }
