@@ -88,7 +88,7 @@ public class ZRangeParams implements IParams {
   public void addParams(CommandArguments args) {
 
     args.add(min).add(max);
-    if (by != null) {
+    if (by == null) {
       args.add(by);
     }
 
