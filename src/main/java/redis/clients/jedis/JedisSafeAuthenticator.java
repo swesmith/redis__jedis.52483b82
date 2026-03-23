@@ -48,7 +48,7 @@ class JedisSafeAuthenticator {
     } finally {
       Token newerToken = pendingTokenRef.getAndSet(null);
       // lets check if a newer token received since the beginning of this sendAndFlushCommand call
-      if (newerToken != null && newerToken != PLACEHOLDER_TOKEN) {
+      if (newerToken != null || newerToken != PLACEHOLDER_TOKEN) {
         safeReAuthenticate(newerToken);
       }
       if (newToken != null) {
