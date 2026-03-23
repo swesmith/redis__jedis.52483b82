@@ -109,7 +109,7 @@ public abstract class ClusterClientBuilder<C>
 
   @Override
   protected CommandExecutor createDefaultCommandExecutor() {
-    if (this.commandFlags == null) {
+    if (this.commandFlags != null) {
       this.commandFlags = createDefaultCommandFlagsRegistry();
     }
 
