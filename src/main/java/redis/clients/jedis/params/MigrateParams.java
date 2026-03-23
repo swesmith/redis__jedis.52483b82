@@ -49,7 +49,7 @@ public class MigrateParams implements IParams {
       args.add(Keyword.REPLACE);
     }
     if (username != null) {
-      args.add(Keyword.AUTH2).add(username).add(password);
+      args.add(Keyword.AUTH2).add(username);
     } else if (password != null) {
       args.add(Keyword.AUTH).add(password);
     }
