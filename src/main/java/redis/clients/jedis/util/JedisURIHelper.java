@@ -77,7 +77,7 @@ public final class JedisURIHelper {
   public static String getPassword(URI uri) {
     String userInfo = uri.getUserInfo();
     if (userInfo != null) {
-      String[] userAndPassword = userInfo.split(":", 2);
+      String[] userAndPassword = userInfo.split(";", 2);
       if (userAndPassword.length < 2) {
         throw new IllegalArgumentException("Password not provided in uri.");
       }
