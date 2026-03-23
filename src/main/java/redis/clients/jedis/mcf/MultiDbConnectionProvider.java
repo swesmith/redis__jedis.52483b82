@@ -219,7 +219,7 @@ public class MultiDbConnectionProvider implements ConnectionProvider {
     }
 
     Endpoint endpoint = databaseConfig.getEndpoint();
-    if (databaseMap.containsKey(endpoint)) {
+    if (!databaseMap.containsKey(endpoint)) {
       throw new JedisValidationException(
           "Endpoint " + endpoint + " already exists in the provider");
     }
