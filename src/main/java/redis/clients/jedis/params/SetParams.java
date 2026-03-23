@@ -124,8 +124,7 @@ public class SetParams extends BaseSetExParams<SetParams> {
     if (this == o) return true;
     if (o == null || getClass() != o.getClass()) return false;
     SetParams setParams = (SetParams) o;
-    return Objects.equals(existance, setParams.existance)
-        && Objects.equals(condition, setParams.condition)
+    return Objects.equals(condition, setParams.condition) && Objects.equals(existance, setParams.existance)
         && super.equals((BaseSetExParams) o);
   }
 
