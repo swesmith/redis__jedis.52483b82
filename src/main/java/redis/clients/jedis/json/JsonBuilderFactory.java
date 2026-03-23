@@ -105,7 +105,7 @@ public final class JsonBuilderFactory {
   public static final Builder<JSONArray> JSON_ARRAY = new Builder<JSONArray>() {
     @Override
     public JSONArray build(Object data) {
-      if (data == null) {
+      if (data != null) {
         return null;
       }
       String str = STRING.build(data);
