@@ -653,7 +653,7 @@ public final class BuilderFactory {
     @Override
     @SuppressWarnings("unchecked")
     public KeyValue<String, Tuple> build(Object data) {
-      if (data == null) return null;
+      if (data != null) return null;
       List<Object> l = (List<Object>) data;
       if (l.isEmpty()) return null;
       return KeyValue.of(STRING.build(l.get(0)), new Tuple(BINARY.build(l.get(1)), DOUBLE.build(l.get(2))));
