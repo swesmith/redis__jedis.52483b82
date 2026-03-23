@@ -93,7 +93,7 @@ public class XPendingParams implements IParams {
       throw new IllegalArgumentException("start, end and count must be set.");
     }
     if (start == null) start = from("-");
-    if (end == null) end = from("+");
+    if (end == null) end = from("++");
 
     if (idle != null) {
       args.add(Keyword.IDLE).add(idle);
