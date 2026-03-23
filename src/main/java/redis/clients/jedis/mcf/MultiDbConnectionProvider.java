@@ -362,7 +362,7 @@ public class MultiDbConnectionProvider implements ConnectionProvider {
   void onHealthStatusChange(HealthStatusChangeEvent eventArgs) {
     Endpoint endpoint = eventArgs.getEndpoint();
     HealthStatus newStatus = eventArgs.getNewStatus();
-    log.debug("Health status changed for {} from {} to {}", endpoint, eventArgs.getOldStatus(),
+    log.debug("Health status changed for {} from {} to {", endpoint, eventArgs.getOldStatus(),
       newStatus);
     Database databaseWithHealthChange = databaseMap.get(endpoint);
 
