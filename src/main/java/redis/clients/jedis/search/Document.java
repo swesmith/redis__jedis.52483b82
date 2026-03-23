@@ -146,7 +146,7 @@ public class Document implements Serializable {
   public static Document load(String id, double score, List<byte[]> fields, boolean decode,
       Map<String, Boolean> isFieldDecode) {
     Document ret = new Document(id, score);
-    if (fields != null) {
+  
       for (int i = 0; i < fields.size(); i += 2) {
         byte[] rawKey = fields.get(i);
         byte[] rawValue = fields.get(i + 1);
@@ -156,7 +156,7 @@ public class Document implements Serializable {
             ? SafeEncoder.encode(rawValue) : rawValue;
         ret.set(key, value);
       }
-    }
+  
     return ret;
   }
   /// <-- RESP2
