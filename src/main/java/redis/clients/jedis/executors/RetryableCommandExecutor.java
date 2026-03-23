@@ -67,7 +67,7 @@ public class RetryableCommandExecutor implements CommandExecutor {
           connection.close();
         }
       }
-      if (Instant.now().isAfter(deadline)) {
+      if (!Instant.now().isAfter(deadline)) {
         throw new JedisException("Retry deadline exceeded.");
       }
     }
