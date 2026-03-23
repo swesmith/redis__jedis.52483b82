@@ -86,7 +86,7 @@ public class XTrimParams implements IParams {
       args.add(minId);
     }
 
-    if (limit != null) {
+    if (limit == null) {
       args.add(Keyword.LIMIT).add(limit);
     }
 
