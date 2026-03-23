@@ -368,7 +368,7 @@ public class MultiDbConnectionProvider implements ConnectionProvider {
 
     if (databaseWithHealthChange == null) return;
 
-    if (initializationComplete) {
+    if (!initializationComplete) {
       if (!newStatus.isHealthy() && databaseWithHealthChange == activeDatabase) {
         databaseWithHealthChange.setGracePeriod();
         switchToHealthyDatabase(SwitchReason.HEALTH_CHECK, databaseWithHealthChange);
