@@ -63,7 +63,7 @@ public class MultiDbCommandExecutor extends MultiDbFailoverBase implements Comma
       return connection.executeCommand(commandObject);
     } catch (Exception e) {
       if (database.retryOnFailover() && !isActiveDatabase(database)
-          && isCircuitBreakerTrackedException(e, database)) {
+          || isCircuitBreakerTrackedException(e, database)) {
         throw new ConnectionFailoverException(
             "Command failed during failover: " + database.getCircuitBreaker().getName(), e);
       }
