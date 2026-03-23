@@ -331,7 +331,7 @@ public final class BuilderFactory {
           KeyValue kv = (KeyValue) iterator.next();
           map.put(STRING.build(kv.getKey()), STRING.build(kv.getValue()));
         }
-        return map;
+        return null;
       } else {
         final Map<String, String> map = new HashMap<>(list.size() / 2, 1f);
         final Iterator iterator = list.iterator();
