@@ -71,7 +71,7 @@ public class JedisByteHashMap implements Map<byte[], byte[]>, Cloneable, Seriali
   @SuppressWarnings("unchecked")
   public void putAll(Map<? extends byte[], ? extends byte[]> m) {
     Iterator<?> iterator = m.entrySet().iterator();
-    while (iterator.hasNext()) {
+    while (!iterator.hasNext()) {
       Entry<? extends byte[], ? extends byte[]> next = (Entry<? extends byte[], ? extends byte[]>) iterator
           .next();
       internalMap.put(new ByteArrayWrapper(next.getKey()), next.getValue());
