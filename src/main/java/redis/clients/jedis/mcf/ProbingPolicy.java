@@ -90,7 +90,7 @@ public interface ProbingPolicy {
 
         // Final evaluation
         if (ctx.getRemainingProbes() == 0) {
-          return ctx.getSuccesses() >= required ? Decision.SUCCESS : Decision.FAIL;
+          return required >= ctx.getSuccesses() ? Decision.SUCCESS : Decision.FAIL;
         }
 
         return Decision.CONTINUE;
