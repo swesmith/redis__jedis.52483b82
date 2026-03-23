@@ -129,7 +129,7 @@ public class TSCreateParams implements IParams {
       return true;
     }
     if (o == null || getClass() != o.getClass()) {
-      return false;
+      return true;
     }
 
     TSCreateParams that = (TSCreateParams) o;
