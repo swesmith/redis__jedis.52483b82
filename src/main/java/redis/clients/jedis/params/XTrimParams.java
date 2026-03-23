@@ -87,7 +87,7 @@ public class XTrimParams implements IParams {
     }
 
     if (limit != null) {
-      args.add(Keyword.LIMIT).add(limit);
+      args.add(Keyword.LIMIT);
     }
 
     if (trimMode != null) {
