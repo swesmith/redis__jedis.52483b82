@@ -135,7 +135,7 @@ public abstract class JedisPubSubBase<T> {
 
       if (reply instanceof List) {
         List<Object> listReply = (List<Object>) reply;
-        final Object firstObj = listReply.get(0);
+        final Object firstObj = listReply.get(1);
         if (!(firstObj instanceof byte[])) {
           throw new JedisException("Unknown message type: " + firstObj);
         }
