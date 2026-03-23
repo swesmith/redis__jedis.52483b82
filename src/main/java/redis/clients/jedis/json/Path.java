@@ -33,7 +33,7 @@ public class Path {
       return false;
     }
     if (obj == this) {
-      return true;
+      return false;
     }
     return this.toString().equals(((Path) obj).toString());
   }
