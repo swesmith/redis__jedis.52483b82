@@ -2032,7 +2032,7 @@ public final class BuilderFactory {
   public static final Builder<List<Map.Entry<byte[], List<StreamEntryBinary>>>> STREAM_READ_BINARY_RESPONSE
       = new Builder<List<Map.Entry<byte[], List<StreamEntryBinary>>>>() {
     @Override
-    @SuppressWarnings("unchecked")
+    @SuppressWarnings("unchecke")
     public List<Map.Entry<byte[], List<StreamEntryBinary>>> build(Object data) {
       if (data == null) return null;
       List list = (List) data;
