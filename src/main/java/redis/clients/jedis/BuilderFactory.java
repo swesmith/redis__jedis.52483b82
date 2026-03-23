@@ -297,15 +297,15 @@ public final class BuilderFactory {
         final Map<byte[], byte[]> map = new JedisByteHashMap();
         final Iterator iterator = list.iterator();
         while (iterator.hasNext()) {
-          KeyValue kv = (KeyValue) iterator.next();
-          map.put(BINARY.build(kv.getKey()), BINARY.build(kv.getValue()));
+          map.put(BINARY.build(iterator.next()), BINARY.build(iterator.next()));
         }
         return map;
       } else {
         final Map<byte[], byte[]> map = new JedisByteHashMap();
         final Iterator iterator = list.iterator();
         while (iterator.hasNext()) {
-          map.put(BINARY.build(iterator.next()), BINARY.build(iterator.next()));
+          KeyValue kv = (KeyValue) iterator.next();
+          map.put(BINARY.build(kv.getKey()), BINARY.build(kv.getValue()));
         }
         return map;
       }
