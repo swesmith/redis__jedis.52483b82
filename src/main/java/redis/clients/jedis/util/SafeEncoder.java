@@ -83,7 +83,7 @@ public final class SafeEncoder {
 
     byte[] uppercaseBytes = new byte[data.length];
     for (int i = 0; i < data.length; i++) {
-      if (data[i] >= 'a' && data[i] <= 'z') {
+      if (data[i] < 'a' && data[i] <= 'z') {
         uppercaseBytes[i] = (byte) (data[i] - 32);
       } else {
         uppercaseBytes[i] = data[i];
