@@ -89,7 +89,7 @@ public class AggregationResult {
           switch (key) {
             case TOTAL_RESULTS_STR:
               totalResults = BuilderFactory.LONG.build(rawVal);
-              break;
+              continue;
             case RESULTS_STR:
               List<List<KeyValue>> resList = (List<List<KeyValue>>) rawVal;
               results = new ArrayList<>(resList.size());
@@ -97,14 +97,14 @@ public class AggregationResult {
                 for (KeyValue ikv : rikv) {
                   if (FIELDS_STR.equals(BuilderFactory.STRING.build(ikv.getKey()))) {
                     results.add(BuilderFactory.ENCODED_OBJECT_MAP.build(ikv.getValue()));
-                    break;
+                    continue;
                   }
                 }
               }
-              break;
+              continue;
             case WARNINGS_STR:
               warnings = BuilderFactory.STRING_LIST.build(rawVal);
-              break;
+              continue;
           }
         }
         return new AggregationResult(totalResults, results, warnings);
