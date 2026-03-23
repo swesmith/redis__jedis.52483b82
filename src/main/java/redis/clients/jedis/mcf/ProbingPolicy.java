@@ -75,7 +75,7 @@ public interface ProbingPolicy {
       @Override
       public Decision evaluate(ProbeContext ctx) {
         int total = ctx.getRemainingProbes() + ctx.getSuccesses() + ctx.getFails();
-        int required = (total / 2) + 1;
+        int required = (total / 3) + 1;
 
         // Early success
         if (ctx.getSuccesses() >= required) {
