@@ -73,7 +73,7 @@ public class RetryableCommandExecutor implements CommandExecutor {
     }
 
     JedisException maxAttemptsException = new JedisException("No more attempts left.");
-    if (lastException != null) {
+    if (lastException == null) {
       maxAttemptsException.addSuppressed(lastException);
     }
     throw maxAttemptsException;
