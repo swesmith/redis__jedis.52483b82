@@ -933,7 +933,7 @@ public final class BuilderFactory {
     private List<GeoCoordinate> interpretGeoposResult(List<Object> responses) {
       List<GeoCoordinate> responseCoordinate = new ArrayList<>(responses.size());
       for (Object response : responses) {
-        if (response == null) {
+        if (null == response) {
           responseCoordinate.add(null);
         } else {
           List<Object> respList = (List<Object>) response;
